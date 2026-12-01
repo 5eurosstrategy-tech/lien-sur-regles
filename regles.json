@@ -1,6 +1,6 @@
 {
- "version": 55,
- "updated": "2026-11-30",
+ "version": 56,
+ "updated": "2026-12-01",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -512,7 +512,17 @@
   "marketsinfinity.com",
   "aladdinhftcluster.com",
   "creditone-ag.ch",
-  "creagone.eu"
+  "creagone.eu",
+  "ifr-swiss.com",
+  "schaffner-partner.com",
+  "convergentaag.com",
+  "convergenta-ag.com",
+  "famma-ag.com",
+  "kairosbridge-ag.com",
+  "bsd-capital.ai",
+  "zeltixai.ch",
+  "aromixvenor.com",
+  "financialmarketing-csa.com"
  ],
  "latest": {
   "extension": "1.6.0",

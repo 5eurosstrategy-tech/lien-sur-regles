@@ -1,6 +1,6 @@
 {
- "version": 58,
- "updated": "2026-12-03",
+ "version": 59,
+ "updated": "2026-12-04",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -206,6 +206,12 @@
   ],
   "tpg": [
    "tpg.ch"
+  ],
+  "dropbox": [
+   "dropbox.com",
+   "db.tt",
+   "dropboxusercontent.com",
+   "dropboxstatic.com"
   ]
  },
  "block": [
@@ -529,7 +535,19 @@
   "emiratiglobalmarkets.com",
   "swisssecurityfoundation.com",
   "bitcx.de",
-  "myinvesttrader.com"
+  "myinvesttrader.com",
+  "clear-mount.ch",
+  "clairmontcredit.eu",
+  "clairmont-credit.eu",
+  "clairmont-online.eu",
+  "lmfrsaledeals.com",
+  "elec-paradise.com",
+  "plein-jardin.store",
+  "chaleurchezvous.eu",
+  "flammeschezvous.com",
+  "berolinta.com",
+  "je-partage.online",
+  "monpartage.online"
  ],
  "latest": {
   "extension": "1.6.0",

@@ -1,6 +1,6 @@
 {
- "version": 59,
- "updated": "2026-12-04",
+ "version": 60,
+ "updated": "2026-12-05",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -547,7 +547,9 @@
   "flammeschezvous.com",
   "berolinta.com",
   "je-partage.online",
-  "monpartage.online"
+  "monpartage.online",
+  "dubois-boutique.com",
+  "deztock.fr"
  ],
  "latest": {
   "extension": "1.6.0",

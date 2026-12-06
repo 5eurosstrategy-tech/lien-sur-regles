@@ -1,6 +1,6 @@
 {
- "version": 60,
- "updated": "2026-12-05",
+ "version": 61,
+ "updated": "2026-12-06",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -212,6 +212,18 @@
    "db.tt",
    "dropboxusercontent.com",
    "dropboxstatic.com"
+  ],
+  "lidl": [
+   "lidl.fr",
+   "lidl.ch",
+   "lidl.de",
+   "lidl.com",
+   "lidl.be",
+   "lidl.lu",
+   "lidl.es",
+   "lidl.it",
+   "lidl.nl",
+   "lidl.at"
   ]
  },
  "block": [
@@ -549,7 +561,10 @@
   "je-partage.online",
   "monpartage.online",
   "dubois-boutique.com",
-  "deztock.fr"
+  "deztock.fr",
+  "nllidestockage.com",
+  "lmfrprixpromo.com",
+  "techoccaz.com"
  ],
  "latest": {
   "extension": "1.6.0",

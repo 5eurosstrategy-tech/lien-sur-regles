@@ -1,6 +1,6 @@
 {
- "version": 61,
- "updated": "2026-12-06",
+ "version": 62,
+ "updated": "2026-12-08",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -564,7 +564,17 @@
   "deztock.fr",
   "nllidestockage.com",
   "lmfrprixpromo.com",
-  "techoccaz.com"
+  "techoccaz.com",
+  "dropshare.online",
+  "glambizo.com",
+  "clairmont-direct.eu",
+  "scierie-des-feuillus.com",
+  "lamaisonaugustine.com",
+  "prime-factu-865.com",
+  "prime-factu-567.com",
+  "prime-factu-2.com",
+  "prime-factu-342.com",
+  "gold-curl.fr"
  ],
  "latest": {
   "extension": "1.6.0",

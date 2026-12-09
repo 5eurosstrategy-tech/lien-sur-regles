@@ -1,6 +1,6 @@
 {
- "version": 62,
- "updated": "2026-12-08",
+ "version": 63,
+ "updated": "2026-12-09",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -574,7 +574,16 @@
   "prime-factu-567.com",
   "prime-factu-2.com",
   "prime-factu-342.com",
-  "gold-curl.fr"
+  "gold-curl.fr",
+  "drshare.online",
+  "cabaia-sacs.eu.com",
+  "covyzeria.com",
+  "atelierpiano.fr",
+  "pechecaperlan.com",
+  "montheritagee.com",
+  "boutique-vinyles.fr",
+  "boutiques-vinyles.fr",
+  "boutique-vyniles.fr"
  ],
  "latest": {
   "extension": "1.6.0",

@@ -1,6 +1,6 @@
 {
- "version": 63,
- "updated": "2026-12-09",
+ "version": 64,
+ "updated": "2026-12-10",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -583,7 +583,18 @@
   "montheritagee.com",
   "boutique-vinyles.fr",
   "boutiques-vinyles.fr",
-  "boutique-vyniles.fr"
+  "boutique-vyniles.fr",
+  "relay-dujour-monpaket.com",
+  "lmfrdealcart.com",
+  "lidlofffr.shop",
+  "dalivaro.shop",
+  "manucurist-fr.eu.com",
+  "jott-outlet.eu.com",
+  "meubleskranklader.com",
+  "meubleskranklader.shop",
+  "beasax.com",
+  "prearrival-hub-secvre.com",
+  "mondocs.my.id"
  ],
  "latest": {
   "extension": "1.6.0",

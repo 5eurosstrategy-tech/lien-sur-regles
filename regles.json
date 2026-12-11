@@ -1,6 +1,6 @@
 {
- "version": 64,
- "updated": "2026-12-10",
+ "version": 65,
+ "updated": "2026-12-11",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -594,7 +594,12 @@
   "meubleskranklader.shop",
   "beasax.com",
   "prearrival-hub-secvre.com",
-  "mondocs.my.id"
+  "mondocs.my.id",
+  "seugax.com",
+  "meokux.com",
+  "tuowox.com",
+  "brikenstoke.shop",
+  "brikestock.shop"
  ],
  "latest": {
   "extension": "1.6.0",

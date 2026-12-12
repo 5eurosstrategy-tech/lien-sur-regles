@@ -1,6 +1,6 @@
 {
- "version": 65,
- "updated": "2026-12-11",
+ "version": 66,
+ "updated": "2026-12-12",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -599,7 +599,19 @@
   "meokux.com",
   "tuowox.com",
   "brikenstoke.shop",
-  "brikestock.shop"
+  "brikestock.shop",
+  "mestransports.com",
+  "varinexo.shop",
+  "trovencia.shop",
+  "verloma.shop",
+  "marvixon.shop",
+  "treloma.shop",
+  "xenlorivan.shop",
+  "borealix.shop",
+  "douglashomespace.com",
+  "oakvelo.com",
+  "patiolara.com",
+  "vinalm.shop"
  ],
  "latest": {
   "extension": "1.6.0",

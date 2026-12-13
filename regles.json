@@ -1,6 +1,6 @@
 {
- "version": 66,
- "updated": "2026-12-12",
+ "version": 67,
+ "updated": "2026-12-13",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -611,7 +611,27 @@
   "douglashomespace.com",
   "oakvelo.com",
   "patiolara.com",
-  "vinalm.shop"
+  "vinalm.shop",
+  "velo-hofer.com",
+  "bitrex.digital",
+  "elektrogaming.com",
+  "velogschaft.com",
+  "vaczip.com",
+  "themost.ch",
+  "evenshop.ch",
+  "berocca-ag.net",
+  "berroca-gruppe.com",
+  "kanzleitreuhand.com",
+  "kanzlei-treuhand.com",
+  "kanzleitreuhand.ch",
+  "cifmarkets.digital",
+  "novaramarkets-clients.com",
+  "novaramarkets-kyc.com",
+  "hauspellets.ch",
+  "viriora-ai.net",
+  "fullvisam.com",
+  "dopeskijacke.com",
+  "clairavelle.com"
  ],
  "latest": {
   "extension": "1.6.0",

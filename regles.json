@@ -1,6 +1,6 @@
 {
- "version": 67,
- "updated": "2026-12-13",
+ "version": 68,
+ "updated": "2026-12-14",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -631,7 +631,9 @@
   "viriora-ai.net",
   "fullvisam.com",
   "dopeskijacke.com",
-  "clairavelle.com"
+  "clairavelle.com",
+  "cifmarkets.services",
+  "lidllcs.shop"
  ],
  "latest": {
   "extension": "1.6.0",

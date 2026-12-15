@@ -1,6 +1,6 @@
 {
- "version": 68,
- "updated": "2026-12-14",
+ "version": 69,
+ "updated": "2026-12-15",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -633,7 +633,12 @@
   "dopeskijacke.com",
   "clairavelle.com",
   "cifmarkets.services",
-  "lidllcs.shop"
+  "lidllcs.shop",
+  "tradeeu-global.tech",
+  "rov1auto.com",
+  "frigora.fr",
+  "maison-chevrier.fr",
+  "novaaparis.com"
  ],
  "latest": {
   "extension": "1.6.0",

@@ -1,6 +1,6 @@
 {
- "version": 71,
- "updated": "2026-12-17",
+ "version": 72,
+ "updated": "2026-12-18",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -645,7 +645,10 @@
   "vigit99.com",
   "ccget123.com",
   "cifmarkets.vip",
-  "btambb.com"
+  "btambb.com",
+  "digitalasset-guard.com",
+  "fexslogistics.com",
+  "novacomptoir.com"
  ],
  "latest": {
   "extension": "1.6.0",

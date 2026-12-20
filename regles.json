@@ -1,6 +1,6 @@
 {
-  "version": 73,
-  "updated": "2026-12-19",
+  "version": 74,
+  "updated": "2026-12-20",
   "brands": {
     "wetransfer": [
       "wetransfer.com",
@@ -653,7 +653,15 @@
     "flandbec.com",
     "quernave.com",
     "brumemotors.com",
-    "luciacastelli.com"
+    "luciacastelli.com",
+    "24h-supportcenter.com",
+    "paiement-order.my",
+    "savesrlla.com",
+    "ldcition.com",
+    "receptionmgmnt-sealroomid1784.com",
+    "receptionmgmnt-sealroomid3597.com",
+    "prime-assistance-info.com",
+    "monespaces-santes.com"
   ],
   "latest": {
     "extension": "1.6.0",

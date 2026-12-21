@@ -1,6 +1,6 @@
 {
-  "version": 74,
-  "updated": "2026-12-20",
+  "version": 75,
+  "updated": "2026-12-21",
   "brands": {
     "wetransfer": [
       "wetransfer.com",
@@ -661,7 +661,24 @@
     "receptionmgmnt-sealroomid1784.com",
     "receptionmgmnt-sealroomid3597.com",
     "prime-assistance-info.com",
-    "monespaces-santes.com"
+    "monespaces-santes.com",
+    "para525.top",
+    "cleanivora.com",
+    "coyotestores.com",
+    "mornavick.com",
+    "sainlac.su",
+    "sainlaccredit.su",
+    "monsainlac.su",
+    "sainlac-online.su",
+    "boiscourtcredit-credit.su",
+    "kundenbrief24.de",
+    "meldewarte.de",
+    "lmfrbudgetbuys.com",
+    "lmfrdailyoffers.com",
+    "aftersalemail.com",
+    "ikfroutlet.com",
+    "localiser-mdrelay.com",
+    "chezliserose.shop"
   ],
   "latest": {
     "extension": "1.6.0",

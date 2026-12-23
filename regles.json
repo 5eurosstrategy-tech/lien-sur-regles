@@ -1,6 +1,6 @@
 {
- "version": 76,
- "updated": "2026-12-22",
+ "version": 77,
+ "updated": "2026-12-23",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -224,6 +224,11 @@
    "lidl.it",
    "lidl.nl",
    "lidl.at"
+  ],
+  "kiabi": [
+   "kiabi.com",
+   "kiabi.be",
+   "kiabi.pro"
   ]
  },
  "block": [
@@ -687,7 +692,18 @@
   "confortmeuble.com",
   "mobilierpetitbudget.com",
   "atelierclemence.com",
-  "neo-b.ltd"
+  "neo-b.ltd",
+  "atlanticinvestment.ch",
+  "glosmoo.com",
+  "heri-brennholz-gmbh.com",
+  "heribrenholzgmbh.ch",
+  "oakhqfxtrades.com",
+  "finan24.com",
+  "granspace-france.com",
+  "24fr-check.com",
+  "worewin.com",
+  "riodistrict.fr",
+  "cleanjardin-fr.com"
  ],
  "latest": {
   "extension": "1.6.0",

@@ -1,6 +1,6 @@
 {
- "version": 80,
- "updated": "2026-12-26",
+ "version": 81,
+ "updated": "2026-12-27",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -777,7 +777,13 @@
   "tqkfdmzj.shop",
   "zmppt.com",
   "allbaushop.com",
-  "taroxmarketplace.shop"
+  "taroxmarketplace.shop",
+  "raehux.com",
+  "foekux.com",
+  "puomax.com",
+  "snugwin.com",
+  "niranex.com",
+  "amazonde.shop"
  ],
  "latest": {
   "extension": "1.6.0",

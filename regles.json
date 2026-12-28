@@ -1,6 +1,6 @@
 {
- "version": 81,
- "updated": "2026-12-27",
+ "version": 82,
+ "updated": "2026-12-28",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -783,7 +783,18 @@
   "puomax.com",
   "snugwin.com",
   "niranex.com",
-  "amazonde.shop"
+  "amazonde.shop",
+  "suivistransports.com",
+  "fakaley-ganzou.com",
+  "prime-compte-video.com",
+  "poireau-cerise-lens.com",
+  "urban-tn.fr",
+  "scalecraft.top",
+  "mes-espacesantes.com",
+  "espaceprime-2.com",
+  "aube-estimis.com",
+  "amzsreturnsale.com",
+  "nunztmst.shop"
  ],
  "latest": {
   "extension": "1.6.0",

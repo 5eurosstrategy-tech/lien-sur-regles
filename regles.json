@@ -1,6 +1,6 @@
 {
- "version": 82,
- "updated": "2026-12-28",
+ "version": 83,
+ "updated": "2026-12-29",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -794,7 +794,17 @@
   "espaceprime-2.com",
   "aube-estimis.com",
   "amzsreturnsale.com",
-  "nunztmst.shop"
+  "nunztmst.shop",
+  "fr-birkenstock.shop",
+  "birkenstocks-sale.shop",
+  "shop-birkenstock.fr",
+  "ummahya-shop.com",
+  "ummahya.com",
+  "grandmarche-shop.com",
+  "grandmariemart.shop",
+  "avmonline.shop",
+  "fritzstore.shop",
+  "fritzdirect.shop"
  ],
  "latest": {
   "extension": "1.6.0",

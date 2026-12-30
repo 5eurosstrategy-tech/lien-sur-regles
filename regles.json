@@ -1,6 +1,6 @@
 {
- "version": 83,
- "updated": "2026-12-29",
+ "version": 84,
+ "updated": "2026-12-30",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -804,7 +804,11 @@
   "grandmariemart.shop",
   "avmonline.shop",
   "fritzstore.shop",
-  "fritzdirect.shop"
+  "fritzdirect.shop",
+  "monmondialssuivi.com",
+  "suivitransports.com",
+  "mon-aboprims.com",
+  "maana-store.com"
  ],
  "latest": {
   "extension": "1.6.0",

@@ -1,6 +1,6 @@
 {
- "version": 84,
- "updated": "2026-12-30",
+ "version": 85,
+ "updated": "2026-12-31",
  "brands": {
   "wetransfer": [
    "wetransfer.com",
@@ -808,7 +808,10 @@
   "monmondialssuivi.com",
   "suivitransports.com",
   "mon-aboprims.com",
-  "maana-store.com"
+  "maana-store.com",
+  "prime-relation-abonne.com",
+  "e-prime-formule.com",
+  "e-prime-portail.com"
  ],
  "latest": {
   "extension": "1.6.0",
